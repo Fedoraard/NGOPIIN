@@ -22,12 +22,4 @@ export const PRODUCTS: Product[] = [
     image: '/images/kopi-botol-1l.jpeg',
     category: 'Coffee',
   },
-  {
-    id: '3',
-    name: 'KOPIIN',
-    description: 'Waktunya untuk minum kopi! Kopi premium dengan cita rasa autentik dan berkualitas tinggi.',
-    price: 25000,
-    image: '/images/ngupiin.png',
-    category: 'Coffee',
-  },
 ];

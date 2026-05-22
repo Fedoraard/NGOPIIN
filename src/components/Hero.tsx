@@ -61,7 +61,7 @@ export default function Hero({ onExplore }: { onExplore: () => void }) {
         >
           <div className="aspect-[4/5] rounded-[3rem] overflow-hidden shadow-2xl relative z-10">
             <img
-              src="/images/cufkopiin.png"
+              src="/images/ngupiin.png"
               alt="Coffee Shop Vibe"
               className="w-full h-full object-cover"
             />
